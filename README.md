@@ -16,7 +16,7 @@ Dev focado em **Android Nativo (Kotlin e Jetpack Compose)**, trabalhando também
 
 ### Projetos recentes
 
-- **[Droidshot](https://github.com/thiagoperea/droidshot)**: appzinho desktop/CLI pra tirar screenshot, gravar tela e espelhar Android via `adb` e `scrcpy`.
+- **[Droidshot](https://github.com/thiagoperea/droidshot)**: appzinho pra tirar screenshot, gravar tela e espelhar Android via `adb` e `scrcpy`.
 - **[QuotaDeck](https://github.com/thiagoperea/quota_deck)**: painel multiplataforma pra acompanhar limites de uso de IAs (Claude, Codex, Antigravity, OpenCode) direto das credenciais locais.
 - **[SudoWake](https://github.com/thiagoperea/SudoWake)**: app Android (Kotlin, Jetpack Compose, Koin, Retrofit e testes) pra Wake-on-LAN e shutdown remoto via API/Tailscale.
 - **[Game Mode Android](https://github.com/thiagoperea/game_mode_android)**: utilitário Android (Kotlin, Compose, Material 3 e TileService) pra entrar em modo jogo com controle sem configurar mil coisas.
